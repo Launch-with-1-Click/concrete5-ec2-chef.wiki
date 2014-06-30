@@ -18,7 +18,9 @@ concrete5 Stacks are built with one goal in mind: to make it as easy as possible
 
 ### SSH
 
-* 
+```
+ssh -i /path/to/my-key-pair.pem ubuntu@${public_hostname}
+```
 
 ### Database
 
