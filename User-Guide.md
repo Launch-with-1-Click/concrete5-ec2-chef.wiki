@@ -38,3 +38,13 @@ info+concrete5@digitalcube.jp
 ## Documentation
 
 http://www.concrete5.org/documentation/
+
+## 9. A fix for CVE-2014-6271
+you will need to run the command:
+```
+sudo apt-get update
+```
+you may need to run the following command:
+```
+sudo apt-get upgrade bash
+```
